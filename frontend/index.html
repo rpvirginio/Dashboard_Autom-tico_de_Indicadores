@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KPI Auto Dashboard</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="header">
+        <div>
+          <p class="eyebrow">SaaS KPI Dashboard</p>
+          <h1>Automatic Indicators</h1>
+        </div>
+        <button id="refreshButton">Refresh</button>
+      </header>
+
+      <section class="cards">
+        <article class="card">
+          <p>Sales (month)</p>
+          <strong id="kpiSales">-</strong>
+        </article>
+        <article class="card">
+          <p>Revenue (month)</p>
+          <strong id="kpiRevenue">-</strong>
+        </article>
+        <article class="card">
+          <p>New customers</p>
+          <strong id="kpiNewCustomers">-</strong>
+        </article>
+        <article class="card">
+          <p>Conversion rate</p>
+          <strong id="kpiConversion">-</strong>
+        </article>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>Daily Revenue</h2>
+          <small id="periodLabel"></small>
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>Day</th>
+              <th>Revenue</th>
+            </tr>
+          </thead>
+          <tbody id="dailyRevenueBody"></tbody>
+        </table>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>Alerts</h2>
+          <button id="evaluateAlertsButton">Evaluate now</button>
+        </div>
+        <ul id="alertsList" class="alerts-list"></ul>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
+
